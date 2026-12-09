@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react"
 import logoImg from "../../assets/images/logo.png"
+import { CONTACT } from "../../config"
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -51,8 +52,8 @@ export default function Navbar() {
           <a href="#fitur" className="hover:text-primary-600 transition-colors">
             Fitur
           </a>
-          <a href="#program-pilot" className="hover:text-primary-600 transition-colors">
-            Program Pilot
+          <a href={`#${CONTACT.sectionId}`} className="hover:text-primary-600 transition-colors">
+            Daftar Sekolah
           </a>
           {/* <a href="#faq" className="hover:text-primary-600 transition-colors">
             Pertanyaan
@@ -62,13 +63,10 @@ export default function Navbar() {
         {/* Desktop CTA Action Button (YumLog style pill button) */}
         <div className="hidden lg:flex items-center flex-shrink-0">
           <a
-            href="#daftar-pilot"
-            className="inline-flex items-center gap-2 bg-primary-600 hover:bg-primary-700 text-white text-sm font-bold px-5 py-2.5 rounded-full shadow-md hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition-colors duration-150 border border-primary-500 whitespace-nowrap"
+            href={`#${CONTACT.ctaId}`}
+            className="inline-flex items-center justify-center bg-primary-600 hover:bg-primary-700 text-white text-sm font-bold px-5 py-2.5 rounded-full shadow-md hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition-colors duration-150 border border-primary-500 whitespace-nowrap"
           >
-            <svg className="w-4 h-4 text-accent-300" fill="currentColor" viewBox="0 0 20 20">
-              <path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z" />
-            </svg>
-            <span>Daftar Pilot</span>
+            <span>Daftarkan Sekolahmu</span>
           </a>
         </div>
 
@@ -119,11 +117,11 @@ export default function Navbar() {
               Fitur
             </a>
             <a
-              href="#program-pilot"
+              href={`#${CONTACT.sectionId}`}
               onClick={() => setMobileMenuOpen(false)}
               className="text-text-muted hover:text-primary-600 font-medium py-1 transition-colors"
             >
-              Program Pilot
+              Daftar Sekolah
             </a>
             <a
               href="#faq"
@@ -133,11 +131,11 @@ export default function Navbar() {
               Pertanyaan
             </a>
             <a
-              href="#daftar-pilot"
+              href={`#${CONTACT.ctaId}`}
               onClick={() => setMobileMenuOpen(false)}
               className="w-full text-center bg-primary-600 hover:bg-primary-700 text-white font-bold py-2.5 rounded-xl shadow-md transition-colors mt-1"
             >
-              Daftar Pilot Ramadan 2027
+              Daftarkan Sekolahmu
             </a>
           </div>
         </div>
